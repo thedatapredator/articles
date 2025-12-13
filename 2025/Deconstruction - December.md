@@ -7,13 +7,13 @@ Github
 
 Because why anyone would? Its where code lives and open source projects and all sorts of shit. 
 
-I had this idea about a year ago that I wanted to get back into writing topics that I needed to unpack my mind but also figured it can serve to educate if people one day found it.
+I had this idea about a year ago. I wanted to get back into writing topics that I needed to unpack from my mind. But, I also figured it can serve to educate if people one day found these writings.
 It was also a way to write some memories down that I gathered could be put in safe manner on there without stepping in the nuances. 
 
 I also had the date when I would start to do that. Given that the opportunity of that infamous interview I gave, it was going to be my first topic to write about and let it work from there. 
 I won't bullshit none of you when I say, ever since then and all of this year. I learned quite of alot. From people, scenarios, life. 
 
-In fact, I'm kind of glad I kept conssitency in writing what I wanted to write even when at times, it was hard for me to do so, whether its work or other shit im dealing with. 
+In fact, I'm kind of glad I kept consitency in writing what I wanted to write even when at times, it was hard for me to do so, whether its work or other shit im dealing with. 
 
 So the question becomes, will there be more by 2026?
 
