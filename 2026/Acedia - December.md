@@ -62,7 +62,7 @@ Hell I don't even have an answer to that still. I think now for the first time i
 
 Is a normal life after hacking possible? Yes but I also think if you have the talent for hacking to be legit without stepping in jail. Just fucking do it haha. It took me 10 years to learn this. Don't be a dumbass like me and take the long route. 
 
-As for me? Well keep living in the bed I made. Since I have no one I can rely on therefore there's no one I can rely blame for my own choices.
+As for me? Well keep living in the bed I made. Since I have no one I can rely on therefore there's no one I can blame for my own choices.
 
 I do want to maybe be able to get in digital forensics. Getting back in helping victims of crimes getting their justice and resources so they can move forward in healing. While this is wishful thinking. But if all life gives me is an IT help desk job then i'm good. If my book when it comes out does a little something, I'll be good.
 
