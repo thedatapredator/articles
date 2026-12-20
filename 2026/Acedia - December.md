@@ -3,7 +3,7 @@ _Because where do you go after everything?_
 
 December 2026. 
 
-It been 20 years since I started hacking. It also marks the decade since retirement from hacking as I retired in June 2016. 
+It's been 20 years since I started hacking. It also marks the decade since retirement from hacking as I retired in June 2016. 
 
 It should feel like an achievement of some kind that I survived all that it comes from dealing from the hacking world or "hacking com" as some in the legal side would say. The truth is, it doesn't feel that way for me. Because believe or not, many within were only taught that the only way that all would stop is when you were in cuffs. Just like the first generation of anonymous who hacked, Kevin Mitnick and others were. Which left them no choice but to turn legit and have the infamy to match that sells to media. 
 
@@ -13,7 +13,7 @@ Most now would find that ludicrous because hacking/cybersecurity is no longer co
 
 But back in 2006 or 2013 or even 2016. It still wasn't there as it is now. 
 
-And after graduating from university, I was stuck with a degree of an industry that I was willing to give a shot. However, I was also burnt out from all the shit I done up to that point that led to my retirement from hacking. So I did what most didn't and wouldn't do. I decided to take some time off. Went to travel for a month then came back. As I returned to America. I end up finding out of my pops' case. I just sighed and shook it off.
+And after graduating from university, I was stuck with a degree of an industry that I was willing to give a shot. However, I was also burnt out from all the shit I done up to that point that led to my retirement from hacking. So I did what most didn't and wouldn't do. I decided to take some time off. Went to travel for a month then came back. As I returned to America. I ended up finding out of my pops' case. I just sighed and shook it off.
 
 Now I had only one goal in mind, try to get a job in corporate America and work honestly.  
 
@@ -31,7 +31,7 @@ It was also this period I reunited with my old group members and actually named 
 
 This happened in part because I was looking for opportunity to get in tech. The other members saw it as another venture because they needed an outlet. The Netwire blog happened and 1 or 2 small side consultant gigs happened. 
 
-I was somewhat happy because it felt that I finally was able to do something small that didn't put me in the circumstances of hacking again. The members were just happy that they could count with some small change for whatever they wanted while having a full time job that took care of their living.  
+I was somewhat happy because it felt that I finally was able to do something small that didn't put me in the circumstances of hacking again. The members were just happy that they could count on some small change for whatever they wanted while having a full time job that took care of their living.  
 
 However that didn't last long and by mid 2020. My group members decided it was time to move on. So they had their time. Some part of me felt that I could do some more. So I stayed and joined Anonymous under a sec to do other things that were good for the world. But even that didn't last long either. 
 
@@ -45,7 +45,7 @@ Between 2020 - 2023; it was constant contract jobs while not lasting long in the
 
 I had mixed feelings about it to be honest. But then I also corrected myself internally as I made an oath then that it was done (or so I thought). That I wasn't going to talk. 
 
-Over time, getting sick of the lifestyle I had of instability income and feeling that I almost had no future and look in other states for opportunities that I just saw in LA were just not there. I contemplated joining the military and once I saw that there was a program for cybersecurity. I felt empowered to do it that even I couldn't understand the why. So I contacted one of the branches and talk with the recruiters. And for the most part it was almost set. But in the last talk I had with the recruiter. I asked them if I went through the program after training was done. Long story short, I basically walked out angrily and mentally said "fuck off". But I also sighed when I got back in my car. I also realized my regret in not pursuing something in computer science when I had the chance back in school. I felt defeated. But I also knew feeling sorry for myself wasn't an option. So once again, back to square one until eventually I encountered the legal field, which is what where I am now
+Over time, getting sick of the lifestyle I had of instability income and feeling that I almost had no future and look in other states for opportunities that I just saw in LA were just not there. I contemplated joining the military and once I saw that there was a program for cybersecurity. I felt empowered to do it that even I couldn't understand the why. So I contacted one of the branches and talk with the recruiters. And for the most part it was almost set. But in the last talk I had with the recruiter. I asked them if I went through the program after training was done. Long story short, I basically walked out angrily and mentally said "fuck off". But I also sighed when I got back in my car. I also realized my regret in not pursuing something in computer science when I had the chance back in school. I felt defeated. But I also knew feeling sorry for myself wasn't an option. So once again, back to square one until eventually I encountered the legal field, which is where I am now
 
 <ins>_*Question of Purpose*_</ins>
 
@@ -53,7 +53,7 @@ By the time I came around and eventually spoke out in Oct 2024 due to trying in 
 
 _What the fuck is the point of all this I'm doing?_
 
-The friend I tried to help decided to push me out, Where I thought I would find understanding in people all I got was negativity, the community that I came back to I felt out of place and everywhere else I turned to was just...empty and sadness. And my job well that was a constant beyond burnout until HR tried to do corporate shit on me but failed. All  While I was still reporting foul shit, finding a bot distribution network that aid it and speaking to some people bigger than me to take it further.
+The friend I tried to help decided to push me out, Where I thought I would find understanding in people all I got was negativity, the community that I came back to I felt alienated and everywhere else I turned to was just...empty and sadness. And my job well that was a constant beyond burnout until HR tried to do corporate shit on me but failed. All  While I was still reporting foul shit, finding a bot distribution network that aided it and speaking to some people bigger than me for them to take it further and investigate.
 
 That question of purpose was the constant struggle I faced this year too. Like I don't know what or where I could contribute?
 
