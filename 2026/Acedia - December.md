@@ -16,7 +16,7 @@ But back in 2006 or 2013 or even 2016. It still wasn't there as it is now.
 
 And after graduating from university, I was stuck with a degree of an industry that I was willing to give a shot. However, I was also burnt out from all the shit I done up to that point that lead to my retirement from hacking. So I did what most didn't and wouldn't do. I decided to take some time off. Went to travel for a month then came back. As I returned to America. I end up finding out of my pops case. I just sighed and shook it off.
 
-Now I had only one goal in mind, try to get a job in corporate America and work honestly.
+Now I had only one goal in mind, try to get a job in corporate America and work honestly.  
 
 <ins>_*Trying to live the normal life isn't all that*_</ins>
 
@@ -24,7 +24,7 @@ But through that journey. I realized that the things I neglected in college that
 
 Because I still struggled with the memories of my hacking days, I did try to not resort to that to make money because I genuinely thought that it was a done chapter. And selling drugs or other criminal activity was a no because I imagined if the feds were trailing me and found out who my pops was. They would have a field day. 
 
-So I struggled. I was told that I had no future in the field I got my studies from. I was shunned, dismissed from any company I tried to apply. No callbacks, etc. I was like that until I eventually got a routine stable job in a small jewelry shop a year and 3 months after university graduation. and I was somewhat ok...until I wasn't. But that was also what being an adult meant. Dealing with whatever life gave you. So I did until circumstances said, you had to leave the job. So I did. That was in December 2019. 
+So I struggled. I had no safe net and only have myself.  I was told that I had no future in the field I got my studies from. I was shunned, dismissed from any company I tried to apply. No callbacks, etc. I was like that until I eventually got a routine stable job in a small jewelry shop a year and 3 months after university graduation. and I was somewhat ok...until I wasn't. But that was also what being an adult meant. Dealing with whatever life gave you. So I did until circumstances said, you had to leave the job. So I did. That was in December 2019. 
 
 Back to the job hunting process and cycle again. 
 
@@ -32,8 +32,7 @@ It was also this period I reformed with my old group and actually named ourselve
 
 This happened in part because I was looking for opportunity to get in tech. The other members saw it as another venture because they needed an outlet. The Netwire blog happened and 1 or 2 small side consultant gigs happened. 
 
-I was somewhat happy because it felt that I finally was able to do something small that didn't put me in the circumstances of hacking again. The members were just happy that they could count with some small change for whatever they
-wanted while having a full time job that took care of their living.  
+I was somewhat happy because it felt that I finally was able to do something small that didn't put me in the circumstances of hacking again. The members were just happy that they could count with some small change for whatever they wanted while having a full time job that took care of their living.  
 
 However that didn't last long and by mid 2020. My group members decided it was time to move on. So they had their time. Some part of me felt that I could do some more. So I stayed and join anonymous under a sec to do other things that were good for the world. But even that didn't last long either. 
 
@@ -63,7 +62,9 @@ Hell I don't even have an answer to that still. I think now for the first time i
 
 Is a normal life after hacking possible? Yes but I also think if you have the talent for hacking to be legit without stepping in jail. Just fucking do it haha. It took me 10 years to learn this. Don't be a dumbass like me and take the long route. 
 
-As for me? Well keep living in the bed I made. I do want to maybe be able to get in digital forensics. Getting back in helping victims of crimes getting their justice and resources so they can move forward in healing. While this is wishful thinking. But if all life gives me is an IT help desk job then i'm good. If my book when it comes out does a little something, I'll be good.
+As for me? Well keep living in the bed I made. Since I have no one I can rely on therefore there's no one I can rely blame for my own choices.
+
+I do want to maybe be able to get in digital forensics. Getting back in helping victims of crimes getting their justice and resources so they can move forward in healing. While this is wishful thinking. But if all life gives me is an IT help desk job then i'm good. If my book when it comes out does a little something, I'll be good.
 
 Honestly I'm too old to be a picky bastard. As long as I have some stability in the all around basic areas of life then I'm good.
 
