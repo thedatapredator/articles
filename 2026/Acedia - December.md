@@ -39,7 +39,7 @@ _*Nothing but a blur of instability*_
 
 Between 2020 and 2023, it was a constant cycle of contract jobs that never lasted long. I was helping with my friend's case as she dealt with harassment by using OSINT and HUMIT methodologies. I was facing eviction multiple times and never knew when money would come in, as some people who hired me for gigs wouldn't pay on time. And then there was COVID.
 
-As all this happened, I started to see the rise of infosec influencers. Some decided to use social media to gain a following and make money through ad revenue. Others appeared as guests on podcasts, which catapulted them to myth status for things that, not long ago, I had done and paid for with my mental health. The effects of those experiences still kept me up at night.
+As all this happened, I started to see the rise of infosec influencers. Some decided to use social media to gain a following and make money through ad revenue. Others appeared as guests on podcasts, which catapulted them to myth status for things that, not long ago, I had done and paid for those experiences with my mental health. The effects still kept me up at night.
 
 I had mixed feelings about it, to be honest. But then I also corrected myself internally, reminding myself of the oath I'd made that it was done (or so I thought). That I wasn't going to talk.
 
