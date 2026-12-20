@@ -51,7 +51,7 @@ _*Question of Purpose*_
 
 By the time I came around and eventually spoke out in October 2024, I was trying, in my own way, to help a friend who had relapsed from opioid addiction. I started seeing that the community I had left behind had changed. There were new people I didn't recognize, and some I had never met. After my Soft White Underbelly episode aired in January 2025, I realized just how out of place I felt with everyone.
 
-Some people from that world were okay with me and appreciated the words I said. However, I also started to notice some alienation. At least, that's how I felt. After acknowledging those emotions, I quickly kept myself busy by building a GitHub repository of my writings and working on other things. It wasn't until sometime last year, when I was living out of a hotel, that I realized...
+Some people from that world were okay with me and appreciated the words I said. However, I also started to notice some alienation. At least, that's how I felt. After acknowledging those emotions, I quickly kept myself busy by building a GitHub repo of my writings and working on other things. It wasn't until sometime last year, when I was living out of a hotel, that I realized...
 
 *What the fuck is the point of all this I'm doing?*
 
