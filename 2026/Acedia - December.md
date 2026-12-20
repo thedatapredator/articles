@@ -17,7 +17,7 @@ After graduating from university, I was stuck with a degree in a field I was wil
 
 Now I had only one goal in mind: to try to get a job in corporate America and work honestly.
 
-_*Trying to live the normal life isn't all that*_
+<ins>_*Trying to live the normal life isn't all that*_</ins>
 
 But through that journey, I realized that the things I neglected in college, which would've paid off in my job search and experience, were affecting me. For a while, I had to take odd contract jobs to have some money coming in. And living in one of America's most expensive cities, Los Angeles, sometimes the jobs didn't pay much. So I had to get whatever help I could from the state to make ends meet. I also had to recycle cans.
 
@@ -35,7 +35,7 @@ However, that didn't last long. By mid 2020, my group members decided it was tim
 
 I just knew that I had to find the light, whatever that meant for me.
 
-_*Nothing but a blur of instability*_
+<ins>_*Nothing but a blur of instability*_</ins>
 
 Between 2020 and 2023, it was a constant cycle of contract jobs that never lasted long. I was helping with my friend's case as she dealt with harassment by using OSINT and HUMIT methodologies. I was facing eviction multiple times and never knew when money would come in, as some people who hired me for gigs wouldn't pay on time. And then there was COVID.
 
@@ -47,7 +47,7 @@ Over time, I grew sick of the lifestyle of unstable income and the feeling that 
 
 But I also sighed when I got back in my car. I realized how much I regretted not pursuing something in computer science when I had the chance back in school. I felt defeated. But I also knew feeling sorry for myself wasn't an option. So once again, I was back to square one until eventually I encountered the legal field, which is where I am now.
 
-_*Question of Purpose*_
+<ins>_*Question of Purpose*_</ins>
 
 By the time I came around and eventually spoke out in October 2024, I was trying, in my own way, to help a friend who had relapsed from opioid addiction. I started seeing that the community I had left behind had changed. There were new people I didn't recognize, and some I had never met. After my Soft White Underbelly episode aired in January 2025, I realized just how out of place I felt with everyone.
 
