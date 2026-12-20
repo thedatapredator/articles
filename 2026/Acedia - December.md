@@ -57,20 +57,19 @@ Some people from that world were okay with me and appreciated the words I said. 
 
 The friend I tried to help decided to push me out. Where I thought I would find understanding in people, all I got was negativity. I felt out of place in the community I had returned to, and everywhere else I turned was just... emptiness and sadness. And my job? Well, that was a constant state of burnout until HR tried to pull some corporate shit on me but failed.
 
-All while I was still reporting foul shit, I found a bot distribution network that aided it and started speaking to people bigger than me to take it further by investigating it.
+While I was still reporting foul shit, I found a bot distribution network that aided it. I started speaking to people bigger than me to take the investigation further.
 
-That question of purpose was a constant struggle I faced this year, too. I just don't know what or where I could contribute it.
+That question of purpose was a constant struggle I faced this year, too. I just don't know what or where I could contribute.
 
 Hell, I don't even have an answer to that still. I think that, for the first time in my life, I mentally feel like I'm decompressing from all the intensity my life has involved since retiring from hacking. But all the lessons are what made me the person I am now, with a perspective of my own.
 
-Is a normal life after hacking possible? Yes. But I also think that if you have the talent for hacking. Just fucking do it and be legit, haha. It took me 10 years to learn this. Don't be a dumbass like me and take the long route because you think you're the exception.
+Is a normal life after hacking possible? Yes. But I also think that if you have the talent for hacking, you should just fucking do it as now there's legal ways to without facing the threat of arrest. It took me 10 years to learn this. Don't be a dumbass like me and take the long route because you think you're the exception.
 
 As for me? Well, I'll keep living in the bed I made. Since I have no one I can rely on, there's no one I can blame for my own choices.
 
-I do want to maybe be able to get into digital forensics. Getting back into helping victims of crime obtain justice and find resources so they can move forward in their healing. This might be wishful thinking, but if all life gives me is an IT help desk job, then I'm good. If my book, when it comes out, does a little something, I'll be good.
+I want to get back into helping victims of crime obtain justice and find resources so they can move forward in their healing. This might be wishful thinking however as life is unpredictable. If all life gives me is an IT help desk job, then I'm good. If when my book comes out does a little something, I'll be good.
 
 Honestly, I'm too old to be a picky bastard. As long as I have some stability in the basic areas of life, then I'm good.
 
-Take care,
-
+Take care, <br>
 Dexer
