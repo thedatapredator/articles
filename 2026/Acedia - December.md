@@ -5,7 +5,7 @@ December 2026
 
 It's been 20 years since I started hacking. It also marks a decade since I retired from hacking in June 2016.
 
-It should feel like an achievement of some kind that I survived everything that came with being involved in the hacking world, or "hacking com," as some on the legal side would say. The truth is, it doesn't feel that way for me. Because, believe it or not, many within that world were taught that the only way it would all stop was when they ended up in cuffs. Just like the first generation of Anonymous hackers, Kevin Mitnick, and others, they eventually had to turn legitimate and gained the kind of infamy that sells in the media.
+It should feel like an achievement of some kind that I survived everything that came with being involved in the hacking world, or "hacking com," as some on law enforcement would say. The truth is, it doesn't feel that way for me. Because, believe it or not, many within that world were taught that the only way it would all stop was when they ended up in cuffs. Just like the first generation of Anonymous hackers, Kevin Mitnick, and others, they eventually had to turn legitimate and gained the kind of infamy that sells in the media.
 
 But almost nobody teaches you about life after hacking if you decide to stop on your own merit.
 
