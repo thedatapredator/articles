@@ -41,7 +41,7 @@ Between 2020 and 2023, it was a constant cycle of contract jobs that never laste
 
 As all this happened, I started to see the rise of infosec influencers. Some decided to use social media to gain a following and make money through ad revenue. Others appeared as guests on podcasts, which catapulted them to myth status for things that, not long ago, I had done and paid for those experiences with my mental health. The effects still kept me up at night.
 
-I had mixed feelings about it, to be honest. But then I also corrected myself internally, reminding myself of the oath I'd made that it was done (or so I thought). That I wasn't going to talk.
+I had mixed feelings about it, to be honest. But then I also corrected myself internally, reminding myself of the oath I'd made that that I wasn't going to talk as I was moving on (or so I thought that I would stay quiet).
 
 Over time, I grew sick of the lifestyle of unstable income and the feeling that I almost had no future. I started looking in other states for opportunities that I just couldn't find in LA. I contemplated joining the military, and once I saw that there was a program for cybersecurity, I felt empowered to pursue it in a way that even I couldn't understand. So I contacted one of the branches and talked with the recruiters. For the most part, it was almost set. But during my last conversation with the recruiter, I asked whether the program would continue after the training was completed. Long story short, I basically walked out angrily and mentally said, "Fuck off."
 
